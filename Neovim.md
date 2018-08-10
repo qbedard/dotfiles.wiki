@@ -1,12 +1,12 @@
-# General Config
+## General Config
 
 - The config is written to be mostly compatible with both Vim and Neovim.
 - `<Leader>` is `<Space>`.
 - The system clipboard is the default clipboard.
 
-# Shortcuts
+## Shortcuts
 
-## Navigation
+### Navigation
 
 |Function|Shortcut
 |-|-
@@ -24,7 +24,7 @@
 
 <small>* Doesn't work in most terminals.</small>
 
-## Editing
+### Editing
 
 |Function|Shortcut
 |-|-
@@ -57,7 +57,7 @@
 |leading space|s
 |`<tag></tag>`|t
 
-## Fuzzy, Tags, Etc
+### Fuzzy, Tags, Etc
 
 |Function|Shortcut
 |-|-
