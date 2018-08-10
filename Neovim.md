@@ -63,6 +63,7 @@
 |-|-
 |Fuzzy search ([ctrlp.vim](https://github.com/kien/ctrlp.vim))|`<C-p>`
 |[Tagbar](https://github.com/majutsushi/tagbar)|`<Leader>t`
+|Reveal character metadata|`ga`
 
 ## Commands
 
