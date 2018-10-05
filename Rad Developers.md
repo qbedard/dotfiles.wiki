@@ -1,3 +1,5 @@
+* [Gary Bernhardt](https://github.com/garybernhardt)
+  - [Destroy All Software](https://destroyallsoftware.com)
 * [Kenneth Reitz](https://github.com/kennethreitz)
   - [Hitchhiker's Guide to Python](https://docs.python-guide.org)
   - [Legit](https://github.com/kennethreitz/legit)
