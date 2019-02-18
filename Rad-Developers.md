@@ -1,6 +1,8 @@
 * [Andrew Gallant](https://github.com/BurntSushi)
   - [ripgrep](https://github.com/BurntSushi/ripgrep)
   - various rust libs and tools
+* [Andrew Radav](https://github.com/AndrewRadev)
+  - oodles of handy, practical Vim plugins
 * [Gary Bernhardt](https://github.com/garybernhardt)
   - [Destroy All Software](https://destroyallsoftware.com)
 * [Kenneth Reitz](https://github.com/kennethreitz)
