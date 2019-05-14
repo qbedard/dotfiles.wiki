@@ -61,8 +61,7 @@
 
 |Function|Shortcut
 |-|-
-|Fuzzy search ([ctrlp.vim](https://github.com/kien/ctrlp.vim))|`<C-p>`
-|ChangeCtrlP Mode|`C-f`/`C-b`
+|Fuzzy search (fzf.vim))|`<C-p>`
 |[Tagbar](https://github.com/majutsushi/tagbar)|`<Leader>t`
 |Reveal character metadata|`ga`
 
